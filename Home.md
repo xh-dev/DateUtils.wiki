@@ -19,13 +19,32 @@ The first factory method provide creation of date without time.
 The second factory method provide creation of date with time.
 
 First we have to create a datetime factory.
+##### BaseTimeZone
+Enum of general timezone commonly used by author.
+
 ##### DatetimeFactory
+DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
 ```java
 //Create datetime factory with default time zone
-DatetimeFactory df = DateDateFactory.instance();
+DatetimeFactory df = DatetimeFactory.instance();
 
 //Create datetime factory with specific time zone
-DatetimeFactory df = DateDateFactory.instance(Timezone.getDefault());
+DatetimeFactory df = DatetimeFactory.instance(Timezone.getDefault());
+
+//Create datetime factory with specific time zone
+DatetimeFactory df = DatetimeFactory.instance(BaseTimeZone.Asia_Hong_Kong);
+```
+##### DateFactory
+DateFactory provide DateBuilder which operating including date and timezone.
+```java
+//Create date factory with default time zone
+DateFactory df = DateFactory.instance();
+
+//Create date factory with specific time zone
+DateFactory df = DateFactory.instance(Timezone.getDefault());
+
+//Create date factory with specific time zone
+DateFactory df = DateFactory.instance(BaseTimeZone.Asia_Hong_Kong);
 ```
 
 #### DatetimeBuilder
