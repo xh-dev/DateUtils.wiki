@@ -21,9 +21,6 @@ The second factory method provide creation of date with time.
 First we have to create a datetime factory.
 ##### BaseTimeZone
 Enum of general timezone commonly used by author.
-
-##### DatetimeFactory
-DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
 ```java
 //Create datetime factory with default time zone
 DatetimeFactory df = DatetimeFactory.instance();
@@ -34,6 +31,33 @@ DatetimeFactory df = DatetimeFactory.instance(Timezone.getDefault());
 //Create datetime factory with specific time zone
 DatetimeFactory df = DatetimeFactory.instance(BaseTimeZone.Asia_Hong_Kong);
 ```
+
+##### DatetimeFactory
+DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
+```java
+//Create datetime factory with specific time zone
+TimeZone tz = BaseTimeZone.Asia_Hong_Kong.timeZone();
+```
+
+#### DatetimeBuilder
+After we get the datetime factory, we could occurred datetime builder.
+```java
+//Create datetime builder of date 1970-01-01 00:00:00.000 with the factory timezone
+DatetimeBuilder db = df.raw();
+
+//Create datetime builder of current datetime with the factory timezone
+DatetimeBuilder db = df.now();
+
+//Create datetime builder of date from Date, Calendar,Long, DatetimeBuilder format with the factory timezone
+DatetimeBuilder db = df.from(Date date);
+DatetimeBuilder db = df.from(Calendar cal);
+DatetimeBuilder db = df.from(Long longDate);
+DatetimeBuilder db = df.from(DatetimeBuilder datetimeBuilder);
+
+//Create datetime builder of date from DateBuilder format with the factory timezone
+DatetimeBuilder db = df.from(DateBuilder dateBuilder);
+```
+
 ##### DateFactory
 DateFactory provide DateBuilder which operating including date and timezone.
 ```java
@@ -47,21 +71,3 @@ DateFactory df = DateFactory.instance(Timezone.getDefault());
 DateFactory df = DateFactory.instance(BaseTimeZone.Asia_Hong_Kong);
 ```
 
-#### DatetimeBuilder
-After we get the datetime factory, we could occurred datetime builder.
-```java
-//Create datetime builder of date 1970-01-01 00:00:00.000 with the factory timezone
-DatetimeBuilder db = df.raw();
-
-//Create datetime builder of current datetime with the factory timezone
-DatetimeBuilder db = df.now();
-
-//Create datetime builder of date from Date,Long, DatetimeBuilder format with the factory timezone
-DatetimeBuilder db = df.from(Date date);
-DatetimeBuilder db = df.from(Calendar cal);
-DatetimeBuilder db = df.from(Long longDate);
-DatetimeBuilder db = df.from(DatetimeBuilder datetimeBuilder);
-
-//Create datetime builder of date from DateBuilder format with the factory timezone
-DatetimeBuilder db = df.from(DateBuilder dateBuilder);
-```
