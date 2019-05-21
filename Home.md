@@ -22,21 +22,21 @@ First we have to create a datetime factory.
 ##### BaseTimeZone
 Enum of general timezone commonly used by author.
 ```java
+//Create timezone with BaseTimeZone Object.
+TimeZone tz = BaseTimeZone.Asia_Hong_Kong.timeZone();
+```
+
+##### DatetimeFactory
+DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
+```java
 //Create datetime factory with default time zone
 DatetimeFactory df = DatetimeFactory.instance();
 
 //Create datetime factory with specific time zone
 DatetimeFactory df = DatetimeFactory.instance(Timezone.getDefault());
 
-//Create datetime factory with specific time zone
+//Create datetime factory with BaseTimeZone Object
 DatetimeFactory df = DatetimeFactory.instance(BaseTimeZone.Asia_Hong_Kong);
-```
-
-##### DatetimeFactory
-DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
-```java
-//Create datetime factory with specific time zone
-TimeZone tz = BaseTimeZone.Asia_Hong_Kong.timeZone();
 ```
 
 #### DatetimeBuilder
