@@ -4,7 +4,7 @@
 <dependency>
   <groupId>me.xethh.utils</groupId>
   <artifactId>DateUtils</artifactId>
-  <version>6.0.0.RC2-RELASE</version>
+  <version>6.0.0.RC5-RELEASE</version>
 </dependency>
 ```
 
