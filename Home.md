@@ -1,3 +1,6 @@
+# Javadoc
+[Link](https://apidocs.xethh.me) to javadoc
+
 # Dependencies
 ## Dependency - RC version  
 ```xml
