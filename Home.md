@@ -29,8 +29,10 @@ TimeZone tz = BaseTimeZone.Asia_Hong_Kong.timeZone();
 ##### DatetimeFactory
 DatetimeFactory provide DatetimeBuilder which operating including date, time and timezone.
 ```java
+import me.xethh.utils.dateUtils.D;
+
 //Create datetime factory with default time zone
-DatetimeFactory df = DatetimeFactory.instance();
+DatetimeFactory df = D.dt();
 
 //Create datetime factory with specific time zone
 DatetimeFactory df = DatetimeFactory.instance(Timezone.getDefault());
