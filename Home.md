@@ -1,8 +1,6 @@
-# Javadoc
-[Link](https://apidocs.xethh.me/date-utils/6.0.0.RC5/) to javadoc
-
 # Dependencies
 ## Dependency - RC version  
+[Link](https://apidocs.xethh.me/date-utils/6.0.0.RC5/) to javadoc
 ```xml
 <dependency>
   <groupId>me.xethh.utils</groupId>
