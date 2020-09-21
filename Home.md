@@ -119,3 +119,25 @@ DateFactory df = DateFactory.instance(Timezone.getDefault());
 DateFactory df = DateFactory.instance(BaseTimeZone.Asia_Hong_Kong);
 ```
 
+##### Month
+
+*Month* is the enum for the 12 months. 
+```java
+Month month = Month.JAN; //Jan
+```
+
+It also provide next(), previous() function for looping through months.
+```java
+Month next = month.next(); //Feb
+Month previous = month.previous(); //Dec
+```
+
+For converting month to numbers, *Month* provides toCalNumber() and toJavaCalNumber() functions to provide the actual sequence that people daily use(toCalNumber) and the sequence that used in java calendar object(toJavaCalNumber)
+```java
+System.out.println(previous.toCalNumber());  //12
+System.out.println(previous.toJavaCalNumber());  //11
+System.out.println(month.toCalNumber());  //1
+System.out.println(month.toJavaCalNumber());  //0
+System.out.println(next.toCalNumber());  //2
+System.out.println(next.toJavaCalNumber());  //1
+```
